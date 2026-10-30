@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 7</title>
+</head>
+<body>
+<!--Internal JavaScript-->
+<script>
+    //Có thể thêm mã nguồn html vào trong JS
+    //lưu ý:html phải đặt trong cặp dấu ""
+    document.writeln("Hello<br> World");
+    var tenSinhVien = "Nguyễn Văn A";
+    var tuoi = 21;
+    document.writeln(tenSinhVien +"<br>" + tuoi+"<br>");
+    var soThuNhat=10;
+    var soThuHai=5;
+    //+-*/
+    //% chia lấy dư
+    var ketQua = soThuNhat + soThuHai;
+    document.writeln("Kết quả là " + ketQua);
+    //++ --
+    document.writeln(++soThuNhat);
+    document.writeln(--soThuNhat);
+    //+= -= *= /= %=
+    //Tương đương:soThuNhat = soThuNhat + soThuHai
+    soThuNhat *= soThuHai;
+    document.writeln(soThuNhat);
+    //Kiểu dữ liệu
+    //String
+    //Number
+    //boolean: (true/false)
+
+    var a = 10;
+    var b = 5;
+    //Chuyển string => number dùng: parseInt()
+    var tong = parseInt(a) + parseInt(b);
+    document.writeln( tong);
+
+    //Srting
+    document.writeln("<br>");
+    document.writeln(tenSinhVien.length);
+    //Nối chuỗi dùng +
+
+    //Kiểm tra tồn tại
+    //indexOf tìm vị trí xuất hiện đầu tiên (có - vị trí/ko có -1)
+    document.writeln("<br>");
+    document.writeln(tenSinhVien.indexOf("o"));
+    //includes kiểm tra xem từ có trong chuỗi không? Có=true/ko=false
+    document.writeln("<br>");
+    document.writeln(tenSinhVien.includes("o"));
+
+    //replace(thay thế chuỗi)
+    document.writeln("<br>");
+    document.writeln(tenSinhVien.replace("A","Bình"));
+   document.writeln("<br>");
+    document.writeln(tenSinhVien);
+
+    //Kiểm tra ký tự bắt đầu
+    //startsWith
+    document.writeln("<br>");
+    document.writeln(tenSinhVien.startsWith("Văn"));
+
+    //Viết In hoa
+    document.writeln("<br>");
+    document.writeln(tenSinhVien.toUpperCase());
+
+    //Viết in thường
+    document.writeln("<br>");
+    document.writeln(tenSinhVien.toLowerCase());
+
+    //Number
+    //Kiểm tra dữ liệu có phải là số hay không?
+    //var so = 20;
+   // var kq = isNaN();
+   // document.writeln(kq);
+
+    //Date
+    var homNay = new Date();
+    document.writeln("<br>");
+    document.writeln(homNay);
+
+    var ngay =new Date("2/10/2026");
+    document.writeln("<br>");
+    document.writeln(ngay);
+
+    //Lấy năm
+    var nam = homNay.getFullYear();
+    document.writeln("<br>");
+    document.writeln(nam);
+
+    //Lấy tháng
+    var thang = homNay.getMonth();
+    document.writeln("<br>");
+    document.writeln(thang);
+
+    //Lấy ngày
+    var ngay = homNay.getDate();
+    document.writeln("<br>");
+    document.writeln(ngay);
+
+    //Lấy thứ
+    var thu = homNay.getDay();
+    document.writeln("<br>");
+    document.writeln(thu);
+
+    var namSinhA =nam - tuoi;
+    document.writeln("<br>");
+    document.writeln("A sinh năm " + namSinhA);
+
+    //MẢNG (array)
+    var mangSo = [1,2,3,4,5];
+    var mangTen = ["Phúc","Lộc","Thọ"];
+    var thongtinSinhVien = ["Thọ",21,"true"];
+
+    document.writeln("<br>");
+    document.writeln(mangSo[2]);
+
+    document.writeln("<br>");
+    document.writeln(mangTen[2]);
+
+    document.writeln("<br>");
+    document.writeln(thongtinSinhVien[0]);
+
+    //Kiêm tra độ dài mảng length
+    document.writeln("<br>");
+    document.writeln(mangSo.length);
+
+    //Gộp mảng concat
+    var mang = mangSo.concat(mangTen,thongtinSinhVien);
+    document.writeln(mang);
+
+    //join
+    document.writeln("<br>");
+    document.writeln(mangSo.join("-"));
+
+    //pop Lấy ra số cuối cùng
+    document.writeln("<br>");
+    document.writeln(mangSo.pop());
+
+    //push lấy ra số cuối cùng
+    document.writeln("<br>");
+    mangSo.push(6);
+    document.writeln(mangSo);
+
+    //reverse 
+    document.writeln("<br>");
+    document.writeln(mangSo.reverse());
+
+    //var soThuNhat=10;
+    //var soThuHai=5;
+    //==so sánh=
+    //!=so sánh khác
+    //>so sánh lớn hơn
+    //<so sánh nhỏ hơn
+    //>=so sánh lớn hơn hoặc bằng
+    //<=so sánh nhỏ hơn hoặc bằng
+    document.writeln("<br>");
+    document.writeln(soThuNhat >= 10);
+
+    //var soThuNhat=15;
+    //var soThuHai=5;
+    var c= 10;
+    var d= 5.5;
+    //&& []
+    //True && True = True
+    //True && False = False
+    //False && False 
+    document.writeln("<br>");
+    document.writeln((soThuNhat > soThuHai) && (c < d));
+
+    //true || false = 
+    document.writeln("<br>");
+    document.writeln((soThuNhat > soThuHai) || (c < d));
+    //var thu= homNay.getDay();
+    if(thu == 0){
+        document.writeln("Hôm nay là chủ nhật");
+    }
+    else if(thu == 5){
+        document.writeln("Hôm nay là thứ 6");
+    }
+        else {
+            document.writeln("Hôm nay không phải là chủ nhật");
+        }
+        document.writeln("<br>");
+            var diem = 9;
+            if(diem<=4){
+                document.writeln("<br>");
+                document.writeln("Điểm F");
+            }
+            else if(diem>=0 && diem<=4){
+                document.writeln("<br>");
+                document.writeln("Điểm F");
+            }
+            else if(diem>=4 && diem<5){
+                document.writeln("<br>");
+                document.writeln("Điểm D");
+            }
+            else if(diem>=5 && diem<7){
+                document.writeln("<br>");
+                document.writeln("Điểm C");
+            }
+            else if(diem>=7&& diem<8){
+                document.writeln("<br>");
+                document.writeln("Điểm A");
+            }
+
+                else if(diem>=8 && diem<=10){
+                    document.writeln("<br>");
+                    document.writeln("Điểm A+");
+
+            }
+            else{
+                document.writeln("Điểm A");
+            }
+            //object var name={}
+            var thongTinSinhVien = {
+                ten: "Nguyễn Văn A",
+                tuoi: 21,
+                gioiTinh: true,//true:nam/false:nữ
+                diaChi: "Hà Nội",
+                phuong:"Cầu Giấy",
+                
+            }
+            var thongtinPhim={
+                tenPhim: "Người Nhện Khởi Đầu Mới",
+                daoDien: "	Destin Daniel Cretton",
+                theLoai: "Hành động",
+                thoiLuong: 148,
+                namSanXuat: 2026,
+                dienVien:{
+                dienVienChinh:[
+                    "Tom Holland","Zendaya","Jacob Batalon"
+                ],
+                dienVienPhu:[
+                    "Benedict Cumberbatch","Alfred Molina","Jamie Foxx"
+                ]
+                }
+            }
+            document.writeln("<br>");
+            document.writeln(thongtinPhim.dienVien.dienVienChinh[2]);
+
+            //switch case
+            var d = new Date();
+            var theDay =d.getDay();
+            switch(theDay) {
+                case 5:
+                    document.writeln("Finally Friday");
+                    break;
+                    case 6:
+                    document.writeln(" Super Saturday");
+                    break;
+                    case 0:
+                        document.writeln("Sleepy Sunday");
+                    break;
+                    default:
+                        document.writeln("I'm looking forward to this weekend!");
+            }
+
+            for(var index=1; index<=10; index++){
+                document.writeln("<br>Nhục!" + index);
+             
+            }
+            var danhSachSinhVien = ["Phúc","Lộc","Thọ","Thành","Hùng"];
+            document.writeln("<br>Nhục!" + danhSachSinhVien[0]);
+           for(var i=0; i<danhSachSinhVien.length; i++){
+            document.writeln("<br>"+ i + "<br>")
+            document.writeln( "Nhục!" + danhSachSinhVien[i]);
+           }
+      if (ds[i] == "Lộc" || ds[i] == "Phúc") {
+    document.write("Nhục" + ds[i]);
+}
+//popup boxes
+alert("Xin Chào Qúy Vị!");
+
+//confirm
+    var r=confirm("press a button")
+    if (r== true){
+        document.write("You pressed Ok!")
+    }
+    else{
+        document.write("You pressed Cancel!")
+    }
+
+    //promt
+    r = prompt("Nhập vào họ tên","nhập tên vào đây!");
+    document.write(r);
+</script>
+
+<!--external JS-->
+<script src="script.js"></script>
+</body>
+</html>

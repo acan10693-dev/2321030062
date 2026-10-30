@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 8 - JS</title>
+</head>
+<body>
+Họ và tên: <input type="text" id="hoVaTen">
+    </div>
+    <div>
+        <button onclick="xinChao('Hoang An',21)">Xin chào</button>
+    </div>
+    <div>
+        Kết Quả: <input type="text" id="ketQua">
+    </div>
+    <h1>Tính tổng</h1>
+    <div>
+        Số thứ 1: <input type="number" id="soThuNhat">
+    </div>
+    <div>
+        Số thứ 2: <input type="number" id="soThuHai">
+    </div>
+    <div>
+        <button onclick="tinhTong()">Tính tổng</button>
+    </div>
+    <div>
+        Kết Quả: <input type="text" id="tong">
+    </div>
+<script>
+    // Function: Hàm
+    function xinChao() {
+            var ten = document.getElementById("hoVaTen").value;
+            document.getElementById("ketQua").value ="Xin Chào "+ten;
+        }
+    
+         function tinhTong() {
+            var soThuNhat = parseFloat(document.getElementById("soThuNhat").value);
+         var soThuHai = parseFloat(document.getElementById("soThuHai").value);
+             document.getElementById("tong").value = soThuNhat + soThuHai;
+}
+
+    // 1. Đề tạo function dùng cú pháp: function + tên_hàm() {các lệnh thực thi}
+    
+
+    // Gọi hàm: tên_hàm();
+    xinChao();
+    xinChao();
+
+    // 2. Hàm có tham số
+    // function + tên_hàm(tham_số) {các lệnh thực thi}
+    // Lưu ý: các tham số ngăn cách nhau bởi dấu phẩy (,)
+    function xinChao2(ten) {
+        document.write("<br>Xin chào " + ten);
+    }
+
+    xinChao2("Nguyễn Phúc Vĩnh Biệt");
+    xinChao2("Nguyễn Thị Rắn Ri");
+
+    // Sửa hàm xinChao2() để có thể in ra xin chào + tên + tuổi
+    function xinChao3(ten, tuoi) {
+        document.write("<br>Xin chào " + ten + ", tuổi: " + tuoi);
+    }
+
+    xinChao3("Nguyễn Phúc Vĩnh Biệt", 25);
+    xinChao3("Nguyễn Thị Rắn Ri", 30);
+
+    // Tạo hàm để tính chu vi hình chữ nhật
+    function chuviHCN(dai, rong) {
+        return (dai + rong) * 2;
+    }
+
+    // return: trả về giá trị của hàm, khi gọi hàm sẽ nhận được giá trị đó
+    // Gọi hàm chuviHCN() và in ra kết quả
+    document.write("<br>Chu vi hình chữ nhật: " + chuviHCN(5, 10));
+    document.write("<br>Chu vi hình chữ nhật: " + chuviHCN(7, 12));
+
+    var danhSachSinhVien = ["Thúy", "Dương", "Việt", "Huệ", "Thắng"];
+
+    // Dùng for trong in ra xin chào tên trong mảng
+    for (var i = 0; i < danhSachSinhVien.length; i++) {
+        document.write("<br>Xin chào " + danhSachSinhVien[i]);
+    }
+
+    document.write("<br>Bài viết - Việt");
+
+    for (var i = 0; i < danhSachSinhVien.length; i++) {
+        if (danhSachSinhVien[i] != "Việt") {
+            document.write("<br>Xin chào " + danhSachSinhVien[i]);
+        }
+    }
+
+    // Hàm có 2 tham số (tìm kiếm tên sinh viên)
+    // Danh sách sinh viên, tên sinh viên cần tìm
+    // Đầu ra: Nếu có thì in ra có sinh viên / Nếu không có sinh viên
+
+    function timKiemSinhVien(ds, ten) {
+        var coSinhVien = false;
+
+        for (var i = 0; i < ds.length; i++) {
+            if (ds[i] == ten) {
+                coSinhVien = true;
+            }
+        }
+
+        if (coSinhVien == true) {
+            document.write("<br>Có sinh viên " + ten + " trong danh sách");
+        } else {
+            document.write("<br>Không sinh viên " + ten + " trong danh sách");
+        }
+    }
+
+    timKiemSinhVien(danhSachSinhVien, "Huệ");
+
+
+</script>
+
+</body>
+</html>

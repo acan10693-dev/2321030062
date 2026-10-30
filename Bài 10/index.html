@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bài 10</title>
+    <style>
+      main{
+            display: flex;
+        }
+        .trai{
+            width: 75%;
+            height: 500px;
+        }
+        .phai{
+            width: 25%;
+            border: 1px solid gray;
+            border-radius: 20px;
+        }
+        .video{
+            width: 90%;
+            height: 450px;
+            background-color: black;
+            border-radius: 20px;
+        }
+        .bai-hat{
+            width: 95%;
+            height: 80px;
+            margin: 10px auto;
+            background-color: antiquewhite;
+            display: flex;
+            align-items: center;
+        }
+        img{
+            width: 40%;
+        }
+        p{
+            width: 60%;
+        }
+        .bai-hat:hover{
+            background-color: gray;
+        }
+    </style>
+</head>
+<body>
+    <main>
+       <main>
+    <div class="trai">
+        <!-- <div class="video"> 
+           ..
+        </div>                 -->
+        <iframe class="video" src="https://www.youtube.com/embed/zaVirAq5tMs?si=xp-fqEU6Ygd0rKpI" ></iframe>
+        <h1>HK15</h1>
+    </div>
+    <div class="phai">
+         <h1>Danh Sách</h1>
+        <div class="danh-sach">
+        
+        <div onclick="chonBai(1)" class="bai-hat">
+            <img class="anh-bai" src="anhzaisay.png" alt="">
+            <p>ANH ZAI SAY</p>
+        </div>
+        <div onclick="chonBai(2)" class="bai-hat">
+            <img class="anh-bai" src="baobaohoang.png" alt="">
+            <p>BÃO BÃO HOÀNG ƠI</p>
+        </div>
+        
+        <div onclick="chonBai(3)" class="bai-hat">
+            <img class="anh-bai" src="ngu=dot.png" alt="">
+            <p>DỐT=CÚT</p>
+        </div>
+
+        <div onclick="chonBai(4)" class="bai-hat">
+            <img class="anh-bai" src="valorant.png" alt="">
+            <p>ĐÙA VALORANT ƠI</p>
+             </div>
+         </div>
+    </div>            
+   </main>
+    <script src="script.js"></script>
+                </div>
+            </div>
+        </div>
+</body>
+</html>

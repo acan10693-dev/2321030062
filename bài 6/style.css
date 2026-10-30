@@ -1,0 +1,75 @@
+body {
+    background-color: #1c1d20;
+    color: white;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    align-items: center;
+    background-color: #000;
+}
+.danh-sach-muc{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+}
+.lien-ket-muc{
+    text-decoration: none;
+    color: #BCBBBF;
+}
+.dang-chon{
+    background-color: #4C4B51;
+    color: white;
+}
+.muc{
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+.logo{
+    width: 100px;
+}
+.avata{
+    width: 40px;
+    border-radius: 10px;
+}
+.muc:hover{
+    background-color:gray;
+}
+.banner{
+    width: 90%;
+    height: 80vh;
+    margin: 20px auto;
+    background-color: red;
+}
+.banner-img{
+width: 100%;
+border-radius: 20px;
+}
+.the-loai{
+    width: 90%;
+    height: 30vh;
+    margin: 25vh auto;
+    background-color: red;
+}
+.danh-sach-phim{
+    display: flex;
+    justify-content: space-between;
+    margin: 10px auto;
+    gap: 15px;
+}
+.phim{
+    width: 20%;
+    height: 30vh;
+    img{
+        width: 100%;
+        border-radius: 20px;
+    }
+}
+.danh-sach-nhan-vat{
+    display: flex;
+    gap: 15px;
+}
+
+    
+ 
